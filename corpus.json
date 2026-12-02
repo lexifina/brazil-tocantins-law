@@ -1,0 +1,17 @@
+{
+ "corpus": "br/tocantins/acts",
+ "path": "brazil/tocantins/acts",
+ "acts": 1066,
+ "future_branch": "futuro",
+ "publisher": "Assembleia Legislativa do Estado do Tocantins (al.to.leg.br)",
+ "name": "Tocantins",
+ "code": "BR-TO",
+ "language": "pt",
+ "coverage": "1066 acts, 1066 dated versions from 1990-04-09 to 2026-09-01; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1990-04-09",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Assembleia Legislativa do Estado do Tocantins (al.to.leg.br).",
+ "in_force_trailer": "In-force"
+}
