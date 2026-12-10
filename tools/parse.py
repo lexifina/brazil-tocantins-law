@@ -60,7 +60,7 @@ DECISIONS = [
     'publication line, the ementa and the enacting formula. Text after the last article (place, date, signatures) stays '
     'with the last article. Wrapped lines are joined; a line that does not reach the right margin ends its paragraph.',
 ]
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the Assembleia Legislativa's PDFs."]
 
 START = re.compile(r'^\s*\*?\s*(Art\.?\s*\d|§|Par[áa]grafo [úu]nico|[IVXLC]+\s*[-–.]\s|[IVXLC]+\s*[-–]$|[a-z]\)\s|\d+[.)]\s'
